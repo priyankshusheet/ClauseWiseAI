@@ -2,6 +2,8 @@
 
 > **AI-Powered Financial and Legal Document Intelligence Platform**
 
+**Live demo:** https://clausewiseai.vercel.app
+
 ---
 
 ## Abstract
@@ -863,10 +865,10 @@ ClauseWise AI has been successfully designed, developed, and deployed as a compr
 
 ```bash
 # Clone the repo
-git clone https://github.com/priyankshusheet/clausewise-ai.git
+git clone https://github.com/priyankshusheet/ClauseWiseAI.git
 
 # Navigate into the project directory
-cd clausewise-ai
+cd ClauseWiseAI
 
 # Install dependencies
 npm install
